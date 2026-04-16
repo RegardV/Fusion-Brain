@@ -1,0 +1,23 @@
+# Obsidian workspace files
+.obsidian/workspace*
+.obsidian/cache
+.obsidian/plugins/*/data.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Temp / backup
+*.tmp
+*.bak
+*~
+
+# Env
+.env
+.env.local
